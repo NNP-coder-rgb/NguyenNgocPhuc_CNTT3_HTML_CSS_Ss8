@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 0px 0;
+  border: 1px solid transparent;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  object-fit: cover;
+}
+
+.header {
+  height: 205px;
+  text-align: center;
+  padding-top: 60px;
+  background-color: #fbe489;
+}
+
+.link {
+  height: 45px;
+  margin-top: 30px;
+  background-color: #fed7aa;
+  padding: 6px;
+  font-size: large;
+}
+
+.link-item {
+  text-decoration: none;
+  font-weight: 600;
+  color: #833215;
+  transition: all 0.2s linear;
+  margin: 20px;
+  border-radius: 16px;
+}
+
+.link-item:hover {
+  transform: translateX(5px);
+  padding: 10px;
+  background-color: #833215;
+  color: #f7f7f9;
+  border-radius: 16px;
+}
+
+.display {
+  height: 420px;
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.des {
+  width: 420px;
+  height: 150px;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  padding: 20px;
+  position: absolute;
+  bottom: 35px;
+  right: 40px;
+  background-color: #f7f7f9;
+}
+
+.main {
+  height: 560px;
+  margin-top: -10px;
+}
+
+.footer {
+  background-color: #833215;
+  width: 100%;
+  color: #fff;
+  height: 90px;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.main {
+  text-align: center;
+  padding-top: 70px;
+  background-color: #fff7ed;
+}
+
+.box {
+  display: inline-block;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  width: 260px;
+  height: 100px;
+  padding-top: 20px;
+  background-color: #fff;
+}
+
+.box-2 {
+  display: inline-block;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  width: 260px;
+  height: 100px;
+  padding-top: 20px;
+  margin-right: 20px;
+  margin-left: 20px;
+  background-color: #fff;
+}
+.doctor {
+  padding-top: 70px;
+}
+
+.list {
+  padding-top: 100px;
+}
+
+.list p {
+  padding: 5px;
+}
+
+.box:hover {
+  transform: translateY(-20px);
+  background-color: #f1efe5;
+  box-shadow: outset;
+}
+
+.box-2:hover {
+  transform: translateY(-20px);
+  background-color: #f1efe5;
+}
+
+h1 {
+  color: #833215;
+}
+
+h2,
+h3 {
+  color: #833215;
+}
